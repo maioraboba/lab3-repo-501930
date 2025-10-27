@@ -1,0 +1,21 @@
+*   42b3042 Merge branch 'feature2'
+|\  
+| * dcdb351 feature2 change
+* |   0d3bcd3 Merge branch 'feature1'
+|\ \  
+| * | 6a00af7 feature1 change
+| |/  
+| * 17cab32 add requirements.txt 5
+| * a7205f0 add requirements.txt 4
+| * 251d23c add requirements.txt 3
+| | * 79aebc0 Добавлена строка 'кронва'
+| | * 67a11d9 fix conflict add requirements.txt 5
+| | * b7b5bda fix conflict add requirements.txt 4
+| | * f62a302 fix conflict add requirements.txt 3
+| |/  
+|/|   
+* | 32df2d9 Добавлена строка 'кронва'
+|/  
+* 02be9d4 add requirements.txt 2
+* 2e59332 add requirements.txt 1
+* f423870 init
